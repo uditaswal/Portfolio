@@ -9,8 +9,8 @@ export default function Contact() {
         Want to talk about a project or a role? Reach out by email, or find me
         on LinkedIn and GitHub.
       </p>
-      /*
       <div className="mt-4 flex flex-wrap gap-2">
+        {/*
         <a
           href={`mailto:${profile.email}`}
           className="inline-flex h-9 items-center bg-foreground px-3 text-sm text-background transition-opacity hover:opacity-90"
@@ -33,7 +33,7 @@ export default function Contact() {
         >
           GitHub
         </a>
-        */
+        */}
       </div>
     </Section>
   );
