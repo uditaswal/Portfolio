@@ -1,4 +1,4 @@
-import { profile } from "../../data";
+// import { profile } from "../../data";
 import Section from "../Section";
 
 /** Closing call to action: email first, then social links. */
